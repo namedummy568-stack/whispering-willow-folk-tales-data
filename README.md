@@ -1,0 +1,1 @@
+This repository serves as a central location for raw field data, interview transcripts, and multimedia assets collected as part of the 'Whispering Willow' research project, dedicated to the study and preservation of traditional folk practices.
